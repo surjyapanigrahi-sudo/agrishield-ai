@@ -411,11 +411,11 @@ language = st.sidebar.radio(
 # n8n Webhooks. Override these in the deployment environment when endpoints change.
 N8N_WEBHOOK_URL = os.getenv(
     "N8N_WEBHOOK_URL",
-    "https://surjyanp.app.n8n.cloud/webhook/pest-action",
+    "https://snp1970.app.n8n.cloud/webhook/pest-action",
 )
 FEEDBACK_WEBHOOK_URL = os.getenv(
     "N8N_FEEDBACK_WEBHOOK_URL",
-    "https://surjyanp.app.n8n.cloud/webhook/agrishield-feedback",
+    "https://snp1970.app.n8n.cloud/webhook/agrishield-feedback",
 )
 
 ADVISORY_LABEL_MAP = {
