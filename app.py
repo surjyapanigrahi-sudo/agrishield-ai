@@ -626,7 +626,7 @@ with col2:
 
                     st.caption("AI confidence (not field infestation severity)")
                     st.progress(confidence)
-                    st.info("✅ Detection passed the fixed 15% confidence threshold.")
+                    st.info("✅ Detection passed the fixed 50% confidence threshold.")
 
                 else:
                     detected_pest = "unknown"
@@ -717,7 +717,8 @@ Kisan Call Center Hotline: 1800-180-1551
                     st.caption(f"Details: {e}")
 
     elif detected_pest == "unknown":
-        st.info("💡 **No detection above 15%:** Try a clearer close-up or select a different sample image.")
+        st.info(f"💡 **No detection above {confidence_threshold:.0%}:** Try a clearer close-up or select a different sample image.")
+   
 
 if st.session_state.get("last_detection"):
     with st.expander("💬 Farmer Feedback"):
