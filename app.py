@@ -353,12 +353,12 @@ model_version = st.sidebar.selectbox(
     "Detection model",
     ["v2", "v1", "v3_slot1"],
     format_func=lambda x: {
-        "v2": "Wheat v2 (Recommended)",
+        "v2": "Wheat v2 ",
         "v1": "Wheat v1",
-        "v3_slot1": "Wheat v3 Slot 1 (Experimental)",
+        "v3_slot1": "Wheat v3 Slot 1 (Recommended)",
     }[x],
 )
-confidence_threshold = 0.15
+confidence_threshold = 0.50
 
 # ---------------------------------------------------------
 # Sidebar Section 1: Farm & Crop Details
